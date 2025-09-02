@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491595401327",
+    "project_id": "beat-path-e999b",
+    "storage_bucket": "beat-path-e999b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491595401327:android:758b084b05e3bc5980259a",
+        "android_client_info": {
+          "package_name": "com.example.beatpath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDODnp7WKKDWGYYZnVSaT2CsQzhsCSIpIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

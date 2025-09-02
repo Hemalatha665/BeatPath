@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BeatPath" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    <item name="colorPrimary">@color/green</item><![CDATA[
+    ]]><item name="android:statusBarColor">@color/green</item>
+    </style>
+
+    <style name="Theme.BottomNavigation" parent="Base.Theme.BeatPath"  />
+
+    <style name="App.Custom.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/white</item>
+    </style>
+
+
+</resources>
